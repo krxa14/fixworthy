@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "description": "Decide whether to repair, buy or pass on a product. Static site, no backend.",
   "license": "MIT",
+  "author": "Pranav Goriparthi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krxa14/fixworthy.git"
+  },
   "private": true,
   "scripts": {
     "start": "python3 -m http.server 8000",
